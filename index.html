@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Nm internship </title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HR Employee Leave Management System</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>HR Employee Leave Management System</h1>
+
+    <div class="dashboard">
+        <div class="card total">
+            <h3>Total</h3>
+            <p id="totalCount">0</p>
+        </div>
+
+        <div class="card approved-card">
+            <h3>Approved</h3>
+            <p id="approvedCount">0</p>
+        </div>
+
+        <div class="card pending-card">
+            <h3>Pending</h3>
+            <p id="pendingCount">0</p>
+        </div>
+
+        <div class="card rejected-card">
+            <h3>Rejected</h3>
+            <p id="rejectedCount">0</p>
+        </div>
+    </div>
+
+    <form id="leaveForm">
+        <input type="text" id="employeeId" placeholder="Employee ID" required>
+
+        <input type="text" id="employeeName" placeholder="Employee Name" required>
+
+        <input type="date" id="leaveDate" required>
+
+        <input type="text" id="leaveReason" placeholder="Leave Reason" required>
+
+        <select id="status">
+            <option value="Pending">Pending</option>
+            <option value="Approved">Approved</option>
+            <option value="Rejected">Rejected</option>
+        </select>
+
+        <button type="submit" id="submitBtn">
+            Submit Request
+        </button>
+    </form>
+
+    <p id="message"></p>
+
+    <h3>Filter by Status</h3>
+    <select id="filterStatus">
+        <option value="All">All</option>
+        <option value="Pending">Pending</option>
+        <option value="Approved">Approved</option>
+        <option value="Rejected">Rejected</option>
+    </select>
+
+    <table>
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Name</th>
+                <th>Date</th>
+                <th>Reason</th>
+                <th>Status</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+
+        <tbody id="leaveTableBody"></tbody>
+    </table>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
+    <script  src="./script.js"></script>
+
+  </body>
+  
+</html>
